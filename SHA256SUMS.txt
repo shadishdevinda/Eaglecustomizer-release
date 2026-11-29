@@ -1,1 +1,1 @@
-fff0e480db25492489a2c2228dea38abbc635eaaa3864b5c3c4deba6344c57d1  eaglecustomizer_1.0.17_amd64.deb
+5521cfcf569b4155e34e90b2fc8662ae0ee0726e138e98c5bd1b174cb15bfe43  eaglecustomizer_1.0.18_amd64.deb
